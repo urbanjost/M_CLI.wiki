@@ -6,6 +6,4 @@ So far, I only have tested with GNU/gfortran 8.0.3.
 
 I appreciate any feedback. 
 
-If there is interest, perhaps supporting a DOS-like syntax or allowing for keyword descriptions that could be displayed using a predefined --usage switch would be useful?
-
 If you are looking for something else, the Fortran Wiki has a collection of links to command line parsers and related information.
